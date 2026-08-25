@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit HR</title>
+</head>
+<body>
+    <h1>Edit HR</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form }}
+        <br><br>
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
